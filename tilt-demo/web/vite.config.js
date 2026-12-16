@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite'
-import reactRefresh from '@vitejs/plugin-react-refresh'
+import react from '@vitejs/plugin-react'
 
 export default defineConfig({
 
@@ -8,7 +8,7 @@ export default defineConfig({
   // ↑↑↑ change to logLevel: 'info' ↑↑↑
 
 
-  plugins: [reactRefresh()],
+  plugins: [react()],
   server: {
     hmr: {
       clientPort: process.env.VITE_CLIENT_PORT || null

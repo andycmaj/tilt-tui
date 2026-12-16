@@ -1,4 +1,4 @@
-FROM node:16-bullseye-slim
+FROM node:22-bookworm-slim
 
 ENV YARN_CACHE_FOLDER=/cache/yarn
 
